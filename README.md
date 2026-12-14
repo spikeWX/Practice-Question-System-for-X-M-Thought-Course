@@ -1,6 +1,6 @@
 # 刷题网站
 
-习思 / 毛概 两套离线刷题系统的静态站点，纯前端，无后端、无数据库。
+习思 / 毛概 两套离线刷题系统。
 
 **在线地址：** <https://spikewx.github.io/Practice-Question-System-for-X-M-Thought-Course/>
 
@@ -14,6 +14,14 @@ index.html              首页入口
 毛概刷题系统.html        295 题（毛泽东思想和中国特色社会主义理论体系概论）
 .nojekyll               关闭 GitHub Pages 的 Jekyll 处理
 ```
+## 初始界面
+<img width="949" height="603" alt="截屏 2026-12-14 at 22 16 22" src="https://github.com/user-attachments/assets/c892fd7f-5ac7-498d-b0e5-d7346a62ee94" />
+
+## 习思
+<img width="1426" height="1052" alt="截屏 2026-12-14 at 22 17 07" src="https://github.com/user-attachments/assets/b5f6e39e-d89d-4bf1-8d60-0268cd2c2547" />
+
+## 毛概
+<img width="1433" height="1057" alt="截屏 2026-12-14 at 22 17 32" src="https://github.com/user-attachments/assets/78dd8f99-6dae-4249-821c-2c35ab06286c" />
 
 ## 本地打开
 
@@ -37,18 +45,5 @@ GitHub Pages 会在一两分钟内自动更新。
 - 学习进度保存在访问者自己浏览器的 LocalStorage 中，按设备各存各的，不会同步。
 - 清理浏览器数据会丢失进度；应用内有“导出学习进度 / 导入进度”可用于备份。
 - 个别浏览器限制 `file://` 页面的本地存储；托管到 https 或使用 Chrome / Edge 更稳妥。
-- 手机上打开本地 HTML 较麻烦，用网址访问最方便。
+- 手机上也可以打开，用网址访问最方便。
 
-## 自己重新部署（GitHub Pages）
-
-1. 在 GitHub 新建一个 **public** 仓库。
-2. 把本目录的全部文件上传到仓库根目录。
-3. 打开仓库的 **Settings → Pages**。
-4. **Source** 选择 `Deploy from a branch`，分支选 `main`，目录选 `/ (root)`，点 **Save**。
-5. 等一两分钟，访问：
-
-   ```
-   https://<你的用户名>.github.io/<仓库名>/
-   ```
-
-如果以后想用自己的域名，在 Pages 设置里填 Custom domain 即可。
