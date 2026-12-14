@@ -2,9 +2,9 @@
 
 习思 / 毛概 两套离线刷题系统的静态站点，纯前端，无后端、无数据库。
 
-**在线地址：** <https://xwu06425-maker.github.io/quiz-site/>
+**在线地址：** <https://spikewx.github.io/Practice-Question-System-for-X-M-Thought-Course/>
 
-**代码仓库：** <https://github.com/xwu06425-maker/quiz-site>
+**代码仓库：** <https://github.com/spikeWX/Practice-Question-System-for-X-M-Thought-Course>
 
 ## 目录
 
